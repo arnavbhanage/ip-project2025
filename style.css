@@ -1,0 +1,135 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+:root {
+  --bg: #0a0a0a;
+  --text: #f4f4f5;
+  --muted: #a1a1aa;
+  --surface: #18181b;
+}
+
+/* Body layout */
+body {
+  background-color: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Header */
+header {
+  text-align: center;
+  padding: 60px 20px 40px;
+}
+
+header h1 {
+  font-size: 2.6rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+header .tagline {
+  color: var(--muted);
+  font-size: 1.1rem;
+}
+
+/* Showcase layout */
+.city-showcase {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 40px 60px;
+  width: 100%;
+  max-width: 1400px;
+}
+
+/* City cards */
+.city-card {
+  background: var(--surface);
+  border-radius: 20px;
+  overflow: hidden;
+  text-align: center;
+  width: 300px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.city-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+.city-card {
+  text-decoration: none;
+  color: inherit;
+}
+
+.city-card:visited {
+  color: inherit;
+}
+
+.city-card:hover,
+.city-card:focus {
+  text-decoration: none;
+}
+.city-card:active {
+  transform: scale(0.97);
+}
+
+
+.city-card h2 {
+  margin-top: 16px;
+  font-size: 1.4rem;
+  font-weight: 600;
+}
+
+.city-card p {
+  color: var(--muted);
+  margin-bottom: 20px;
+  font-size: 1rem;
+}
+
+.city-card:hover {
+  background-color: #222;
+  color: #4da6ff;
+  box-shadow: 0 0 20px rgba(0, 123, 255, 0.8);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 25px 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+  border-top: 1px solid #1f1f1f;
+  width: 100%;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+a:visited {
+  color: inherit;
+}
+
+a:hover,
+a:focus {
+  text-decoration: none;
+}
+
+.city-card {
+  transition: transform 0.2s ease;
+}
+
+a:active .city-card {
+  transform: scale(0.97);
+}
